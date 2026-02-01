@@ -1,0 +1,25 @@
+# Environment / Config
+.env
+config.php
+credentials.php
+
+# PHP
+vendor/
+composer.lock
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs
+*.log
+error.log
+php_errors.log
+
+# Cache
+cache/
+tmp/
